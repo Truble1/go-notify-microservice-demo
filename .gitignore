@@ -1,0 +1,103 @@
+# Binários compilados
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+# Binários Go na raiz (sem extensão)
+/api-binary
+/worker-binary
+api-test
+worker-test
+
+# Arquivos de teste
+*.test
+*.out
+coverage.out
+coverage.html
+coverage
+*.cover
+*.coverprofile
+coverage.txt
+
+# Dependências Go
+vendor/
+
+# Arquivos IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Arquivos de sistema
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Variáveis de ambiente (manter .env.example)
+.env
+.env.local
+.env.*.local
+
+# Dados Docker
+volumes/
+data/
+evolution_data/
+
+# Coverage
+*.cover
+*.coverprofile
+coverage.html
+coverage.txt
+
+# Build artifacts
+bin/
+build/
+dist/
+tmp/
+temp/
+
+# Arquivos temporários Python (se houver scripts auxiliares)
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+venv/
+.pytest_cache/
+
+# Node modules (se houver)
+node_modules/
+package-lock.json
+yarn.lock
+
+# Go workspace
+go.work
+go.work.sum
+
+# Air (live reload Go)
+tmp/
+.air.toml
+
+# Delve debugger
+__debug_bin
+
+# MacOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
